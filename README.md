@@ -31,7 +31,8 @@ Fetches the complete list of users stored in memory.
 * **Response**: `200 OK`
 * **Postman View**:
 
-<img width="722" height="449" alt="GET All Users" src="[https://github.com/user-attachments/assets/eaab8403-544d-4b9a-ae0d-a3a39eb1f8e3](https://github.com/user-attachments/assets/eaab8403-544d-4b9a-ae0d-a3a39eb1f8e3)" />
+<img width="722" height="449" alt="Screenshot from 2026-02-19 12-58-18" src="https://github.com/user-attachments/assets/0aa31790-e9b8-478c-a12f-779c7c7eeb1f" />
+
 
 ### 2. Create Data (POST)
 
@@ -43,7 +44,8 @@ Adds a new user to the system.
 * **Response**: `201 Created`
 * **Postman View**:
 
-<img width="722" height="449" alt="POST Create User" src="[https://github.com/user-attachments/assets/3b7a5f68-04f1-41ec-995b-156e5b91326e](https://github.com/user-attachments/assets/3b7a5f68-04f1-41ec-995b-156e5b91326e)" />
+<img width="722" height="449" alt="Screenshot from 2026-02-19 12-59-56" src="https://github.com/user-attachments/assets/8a135815-efc4-4086-958b-a934dce5da82" />
+
 
 ### 3. Update Data (PUT)
 
@@ -55,7 +57,8 @@ Modifies an existing user's details by their ID.
 * **Response**: `200 OK`
 * **Postman View**:
 
-<img width="722" height="449" alt="PUT Update User" src="[https://github.com/user-attachments/assets/4e6e6b3f-527d-45f1-9357-0a97a755152a](https://github.com/user-attachments/assets/4e6e6b3f-527d-45f1-9357-0a97a755152a)" />
+<img width="722" height="449" alt="Screenshot from 2026-02-19 13-00-32" src="https://github.com/user-attachments/assets/83a21288-1054-4348-a33b-fd41cb5e39a6" />
+
 
 ### 4. Delete Data (DELETE)
 
@@ -66,7 +69,8 @@ Removes a specific user from the memory array.
 * **Response**: `200 OK`
 * **Postman View**:
 
-<img width="722" height="449" alt="DELETE User" src="[https://github.com/user-attachments/assets/36738b58-0ff2-4fe0-ad38-d683a5ee2c7b](https://github.com/user-attachments/assets/36738b58-0ff2-4fe0-ad38-d683a5ee2c7b)" />
+<img width="722" height="449" alt="Screenshot from 2026-02-19 13-01-36" src="https://github.com/user-attachments/assets/be12ad62-012c-4386-b5af-d9af6abc8230" />
+
 
 ---
 
@@ -145,7 +149,8 @@ node index.js
 After performing all operations and deleting records, the final state of the API is captured below:
 
 **Final GET Request after Deletion:**
-<img width="817" height="300" alt="Final Output" src="[https://github.com/user-attachments/assets/e71d99b0-732b-4ea4-be68-05c0516fed66](https://github.com/user-attachments/assets/e71d99b0-732b-4ea4-be68-05c0516fed66)" />
+<img width="817" height="300" alt="image" src="https://github.com/user-attachments/assets/3fe1ea5f-b5c9-42eb-8d88-d86dec47a0c9" />
+
 
 ---
 
